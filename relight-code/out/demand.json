@@ -1,0 +1,534 @@
+[
+ {
+  "carpark": "Grand Arcade",
+  "capacity": 949,
+  "k": 3,
+  "tau_p": 0.99,
+  "rows": [
+   {
+    "factor": 0.6,
+    "peak": 560,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 135.23385696296012,
+     "G": 0.9991946422516107,
+     "S": 1.0006969015169136,
+     "n": 188736,
+     "unguided": 152,
+     "switches_per_day": 10.551282051282051,
+     "night_G": 1.0,
+     "redirected": 0
+    },
+    "last3": {
+     "kwh_year": 76.63727770425731,
+     "G": 0.9946962953543574,
+     "S": 1.00443586491199,
+     "n": 188736,
+     "unguided": 1001,
+     "switches_per_day": 10.512820512820513,
+     "night_G": 0.9913941480206541,
+     "redirected": 0
+    }
+   },
+   {
+    "factor": 0.8,
+    "peak": 708,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 138.6925688819807,
+     "G": 0.9983752691332914,
+     "S": 1.0020686073121607,
+     "n": 251734,
+     "unguided": 409,
+     "switches_per_day": 16.628205128205128,
+     "night_G": 1.0,
+     "redirected": 6
+    },
+    "last3": {
+     "kwh_year": 85.22838778339286,
+     "G": 0.9956620877593015,
+     "S": 1.00440260386526,
+     "n": 251734,
+     "unguided": 1092,
+     "switches_per_day": 16.608974358974358,
+     "night_G": 0.9948979591836735,
+     "redirected": 8
+    }
+   },
+   {
+    "factor": 1.0,
+    "peak": 890,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 146.3973065863039,
+     "G": 0.9965724596017191,
+     "S": 1.0075744688389752,
+     "n": 314803,
+     "unguided": 1079,
+     "switches_per_day": 29.262820512820515,
+     "night_G": 1.0,
+     "redirected": 245
+    },
+    "last3": {
+     "kwh_year": 96.6279971671259,
+     "G": 0.9948062756708164,
+     "S": 1.009145517355944,
+     "n": 314803,
+     "unguided": 1635,
+     "switches_per_day": 29.33974358974359,
+     "night_G": 0.9937304075235109,
+     "redirected": 209
+    }
+   },
+   {
+    "factor": 1.2,
+    "peak": 1063,
+    "minutes_full": 1149,
+    "constant": {
+     "kwh_year": 155.88638478936048,
+     "G": 0.9606131787837171,
+     "S": 2.0810790465813063,
+     "n": 377182,
+     "unguided": 14856,
+     "switches_per_day": 53.19230769230769,
+     "night_G": 1.0,
+     "redirected": 12289
+    },
+    "last3": {
+     "kwh_year": 109.9071637978053,
+     "G": 0.9594704943502076,
+     "S": 2.095277155583358,
+     "n": 377182,
+     "unguided": 15287,
+     "switches_per_day": 53.333333333333336,
+     "night_G": 0.9878997407087294,
+     "redirected": 12272
+    }
+   },
+   {
+    "factor": 1.4,
+    "peak": 1253,
+    "minutes_full": 7554,
+    "constant": {
+     "kwh_year": 159.9720696236318,
+     "G": 0.9003273968146297,
+     "S": 4.702248741013393,
+     "n": 433419,
+     "unguided": 43200,
+     "switches_per_day": 76.18589743589743,
+     "night_G": 1.0,
+     "redirected": 42101
+    },
+    "last3": {
+     "kwh_year": 117.85086122219447,
+     "G": 0.9002420290757904,
+     "S": 4.6836432811404665,
+     "n": 433419,
+     "unguided": 43237,
+     "switches_per_day": 76.23076923076923,
+     "night_G": 0.9862280030604438,
+     "redirected": 42320
+    }
+   }
+  ]
+ },
+ {
+  "carpark": "Park Street",
+  "capacity": 390,
+  "k": 2,
+  "tau_p": 0.975,
+  "rows": [
+   {
+    "factor": 0.6,
+    "peak": 203,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 88.13953028972244,
+     "G": 0.9990592488747879,
+     "S": 1.0004554733323123,
+     "n": 54212,
+     "unguided": 51,
+     "switches_per_day": 3.3076923076923075,
+     "night_G": 1.0,
+     "redirected": 0
+    },
+    "last3": {
+     "kwh_year": 57.66319559999189,
+     "G": 0.9895779532206892,
+     "S": 1.0045553878549305,
+     "n": 54212,
+     "unguided": 565,
+     "switches_per_day": 3.25,
+     "night_G": 1.0,
+     "redirected": 0
+    }
+   },
+   {
+    "factor": 0.8,
+    "peak": 269,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 88.79981964657519,
+     "G": 0.9984390756012321,
+     "S": 1.0009930185417428,
+     "n": 72393,
+     "unguided": 113,
+     "switches_per_day": 5.4743589743589745,
+     "night_G": 1.0,
+     "redirected": 0
+    },
+    "last3": {
+     "kwh_year": 61.72713983759203,
+     "G": 0.9927064771455804,
+     "S": 1.0037326476737365,
+     "n": 72393,
+     "unguided": 528,
+     "switches_per_day": 5.42948717948718,
+     "night_G": 1.0,
+     "redirected": 0
+    }
+   },
+   {
+    "factor": 1.0,
+    "peak": 330,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 89.98743716980006,
+     "G": 0.997470703232861,
+     "S": 1.0023684790514202,
+     "n": 90539,
+     "unguided": 229,
+     "switches_per_day": 8.782051282051283,
+     "night_G": 1.0,
+     "redirected": 0
+    },
+    "last3": {
+     "kwh_year": 64.74116111453128,
+     "G": 0.9934945161753499,
+     "S": 1.0039021738885852,
+     "n": 90539,
+     "unguided": 589,
+     "switches_per_day": 8.743589743589743,
+     "night_G": 1.0,
+     "redirected": 0
+    }
+   },
+   {
+    "factor": 1.2,
+    "peak": 412,
+    "minutes_full": 125,
+    "constant": {
+     "kwh_year": 93.23117303687461,
+     "G": 0.9943538153127471,
+     "S": 1.0396727774714447,
+     "n": 108746,
+     "unguided": 614,
+     "switches_per_day": 17.94871794871795,
+     "night_G": 1.0,
+     "redirected": 130
+    },
+    "last3": {
+     "kwh_year": 69.10974340323015,
+     "G": 0.990767476504883,
+     "S": 1.0416533077812067,
+     "n": 108746,
+     "unguided": 1004,
+     "switches_per_day": 17.69871794871795,
+     "night_G": 0.9845360824742269,
+     "redirected": 132
+    }
+   },
+   {
+    "factor": 1.4,
+    "peak": 467,
+    "minutes_full": 2315,
+    "constant": {
+     "kwh_year": 94.8173132120394,
+     "G": 0.9743255799178864,
+     "S": 1.5548379068773437,
+     "n": 125923,
+     "unguided": 3233,
+     "switches_per_day": 27.455128205128204,
+     "night_G": 1.0,
+     "redirected": 2762
+    },
+    "last3": {
+     "kwh_year": 71.46186758074853,
+     "G": 0.971403159073402,
+     "S": 1.5467489776772598,
+     "n": 125923,
+     "unguided": 3601,
+     "switches_per_day": 27.512820512820515,
+     "night_G": 0.973568281938326,
+     "redirected": 2730
+    }
+   }
+  ]
+ },
+ {
+  "carpark": "Queen Anne's Terrace",
+  "capacity": 573,
+  "k": 2,
+  "tau_p": 0.975,
+  "rows": [
+   {
+    "factor": 0.6,
+    "peak": 270,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 87.83943176089359,
+     "G": 0.9992914979757085,
+     "S": 1.000549915303913,
+     "n": 49400,
+     "unguided": 35,
+     "switches_per_day": 2.3205128205128207,
+     "night_G": 1.0,
+     "redirected": 0
+    },
+    "last3": {
+     "kwh_year": 55.18131239174701,
+     "G": 0.9889676113360324,
+     "S": 1.005427959758128,
+     "n": 49400,
+     "unguided": 545,
+     "switches_per_day": 2.282051282051282,
+     "night_G": 1.0,
+     "redirected": 0
+    }
+   },
+   {
+    "factor": 0.8,
+    "peak": 356,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 88.53599659651978,
+     "G": 0.9988954790292319,
+     "S": 1.0010100949583676,
+     "n": 66092,
+     "unguided": 73,
+     "switches_per_day": 4.57051282051282,
+     "night_G": 1.0,
+     "redirected": 0
+    },
+    "last3": {
+     "kwh_year": 59.801237852459664,
+     "G": 0.9917236579313684,
+     "S": 1.0047888466527584,
+     "n": 66092,
+     "unguided": 547,
+     "switches_per_day": 4.519230769230769,
+     "night_G": 1.0,
+     "redirected": 0
+    }
+   },
+   {
+    "factor": 1.0,
+    "peak": 433,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 89.65354964243323,
+     "G": 0.9983534710283541,
+     "S": 1.0016184027224537,
+     "n": 82598,
+     "unguided": 136,
+     "switches_per_day": 7.730769230769231,
+     "night_G": 1.0,
+     "redirected": 10
+    },
+    "last3": {
+     "kwh_year": 63.56536179397379,
+     "G": 0.9935712729121771,
+     "S": 1.0051001569625182,
+     "n": 82598,
+     "unguided": 531,
+     "switches_per_day": 7.7756410256410255,
+     "night_G": 1.0,
+     "redirected": 10
+    }
+   },
+   {
+    "factor": 1.2,
+    "peak": 534,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 91.6577140689783,
+     "G": 0.9956390947083644,
+     "S": 1.0069270334132063,
+     "n": 99062,
+     "unguided": 432,
+     "switches_per_day": 13.26923076923077,
+     "night_G": 1.0,
+     "redirected": 126
+    },
+    "last3": {
+     "kwh_year": 67.03471833187392,
+     "G": 0.9909854434596516,
+     "S": 1.0101398103509442,
+     "n": 99062,
+     "unguided": 893,
+     "switches_per_day": 13.16025641025641,
+     "night_G": 0.9875776397515528,
+     "redirected": 123
+    }
+   },
+   {
+    "factor": 1.4,
+    "peak": 619,
+    "minutes_full": 469,
+    "constant": {
+     "kwh_year": 93.71972701205864,
+     "G": 0.9824379001724153,
+     "S": 1.2229166309836423,
+     "n": 115419,
+     "unguided": 2027,
+     "switches_per_day": 21.487179487179485,
+     "night_G": 1.0,
+     "redirected": 1489
+    },
+    "last3": {
+     "kwh_year": 70.44721276055137,
+     "G": 0.9787643282301874,
+     "S": 1.2217395292814217,
+     "n": 115419,
+     "unguided": 2451,
+     "switches_per_day": 21.423076923076923,
+     "night_G": 0.9943502824858758,
+     "redirected": 1485
+    }
+   }
+  ]
+ },
+ {
+  "carpark": "Grafton East",
+  "capacity": 888,
+  "k": 3,
+  "tau_p": 0.99,
+  "rows": [
+   {
+    "factor": 0.6,
+    "peak": 371,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 131.03810197163946,
+     "G": 0.9998785552937748,
+     "S": 1.0000281175055932,
+     "n": 82342,
+     "unguided": 10,
+     "switches_per_day": 1.3076923076923077,
+     "night_G": 1.0,
+     "redirected": 0
+    },
+    "last3": {
+     "kwh_year": 64.38848534648379,
+     "G": 0.9952029341041024,
+     "S": 1.0029103587077635,
+     "n": 82342,
+     "unguided": 395,
+     "switches_per_day": 1.2884615384615385,
+     "night_G": 1.0,
+     "redirected": 0
+    }
+   },
+   {
+    "factor": 0.8,
+    "peak": 470,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 131.4772145393288,
+     "G": 0.9997460616888711,
+     "S": 1.0002272222948552,
+     "n": 110263,
+     "unguided": 28,
+     "switches_per_day": 2.5576923076923075,
+     "night_G": 1.0,
+     "redirected": 0
+    },
+    "last3": {
+     "kwh_year": 67.25351176504468,
+     "G": 0.99503913370759,
+     "S": 1.0032755017498474,
+     "n": 110263,
+     "unguided": 547,
+     "switches_per_day": 2.5448717948717947,
+     "night_G": 0.99581589958159,
+     "redirected": 0
+    }
+   },
+   {
+    "factor": 1.0,
+    "peak": 590,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 132.21394699007,
+     "G": 0.9996078345933462,
+     "S": 1.0003408022308313,
+     "n": 137697,
+     "unguided": 54,
+     "switches_per_day": 4.17948717948718,
+     "night_G": 1.0,
+     "redirected": 0
+    },
+    "last3": {
+     "kwh_year": 69.96380713841036,
+     "G": 0.9947566032665925,
+     "S": 1.0036369052736545,
+     "n": 137697,
+     "unguided": 722,
+     "switches_per_day": 4.211538461538462,
+     "night_G": 1.0,
+     "redirected": 0
+    }
+   },
+   {
+    "factor": 1.2,
+    "peak": 716,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 133.9685383813393,
+     "G": 0.9990565923632362,
+     "S": 1.0013629641005977,
+     "n": 165358,
+     "unguided": 156,
+     "switches_per_day": 7.397435897435898,
+     "night_G": 1.0,
+     "redirected": 18
+    },
+    "last3": {
+     "kwh_year": 73.64615618811494,
+     "G": 0.9934384789366103,
+     "S": 1.0053192988591506,
+     "n": 165358,
+     "unguided": 1085,
+     "switches_per_day": 7.326923076923077,
+     "night_G": 0.9942196531791907,
+     "redirected": 16
+    }
+   },
+   {
+    "factor": 1.4,
+    "peak": 832,
+    "minutes_full": 0,
+    "constant": {
+     "kwh_year": 136.40995307407036,
+     "G": 0.9972141812182899,
+     "S": 1.0101501263351025,
+     "n": 192762,
+     "unguided": 537,
+     "switches_per_day": 11.85897435897436,
+     "night_G": 1.0,
+     "redirected": 243
+    },
+    "last3": {
+     "kwh_year": 78.24659170886927,
+     "G": 0.9915802907212002,
+     "S": 1.0155607958853863,
+     "n": 192762,
+     "unguided": 1623,
+     "switches_per_day": 11.826923076923077,
+     "night_G": 0.9801980198019802,
+     "redirected": 259
+    }
+   }
+  ]
+ }
+]

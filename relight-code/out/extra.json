@@ -1,0 +1,92 @@
+{
+ "Grand Arcade": {
+  "capacity": 949,
+  "valid_peak": 842,
+  "test_peak": 901,
+  "sat": 29,
+  "spread_sign_constant": {
+   "k": 19,
+   "kwh_year": 833.7922445008838,
+   "G": 0.9936150544943981,
+   "S": 1.0207083179376595
+  },
+  "layout_5xN": {
+   "constant": {
+    "k": 3,
+    "kwh_year": 140.39216382348658,
+    "G": 0.9970171821742486
+   },
+   "last3": {
+    "kwh_year": 90.90631031008249,
+    "G": 0.9950191071876697
+   }
+  },
+  "night_G": {
+   "PAT": 0.877742946708464,
+   "constant": 1.0,
+   "last3": 0.9937304075235109
+  }
+ },
+ "Park Street": {
+  "capacity": 390,
+  "valid_peak": 324,
+  "test_peak": 332,
+  "sat": 12,
+  "spread_sign_constant": {
+   "k": 6,
+   "kwh_year": 268.73249068607714,
+   "G": 0.9920476258849777,
+   "S": 1.007481555862913
+  },
+  "night_G": {
+   "PAT": 0.950920245398773,
+   "constant": 1.0,
+   "last3": 1.0
+  }
+ },
+ "Queen Anne's Terrace": {
+  "capacity": 573,
+  "valid_peak": 420,
+  "test_peak": 436,
+  "sat": 18,
+  "spread_sign_constant": {
+   "k": 13,
+   "kwh_year": 570.6937881449768,
+   "G": 0.9952662292065183,
+   "S": 1.0083324213609914
+  },
+  "layout_5xN": {
+   "constant": {
+    "k": 2,
+    "kwh_year": 88.096312757178,
+    "G": 0.9979902661081382
+   },
+   "last3": {
+    "kwh_year": 61.980449310388074,
+    "G": 0.9928206494103974
+   }
+  },
+  "night_G": {
+   "PAT": 0.9609375,
+   "constant": 1.0,
+   "last3": 1.0
+  }
+ },
+ "Grafton East": {
+  "capacity": 888,
+  "valid_peak": 579,
+  "test_peak": 598,
+  "sat": 27,
+  "spread_sign_constant": {
+   "k": 11,
+   "kwh_year": 480.62893269347944,
+   "G": 0.9929410226802327,
+   "S": 1.0078530848488172
+  },
+  "night_G": {
+   "PAT": 0.911660777385159,
+   "constant": 1.0,
+   "last3": 1.0
+  }
+ }
+}
