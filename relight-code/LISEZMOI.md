@@ -1,6 +1,6 @@
 # Relight, Don't Predict — code et sorties
 
-Code et résultats de l'article *Relight, Don't Predict: Energy-Efficient LED Parking Guidance in a Digital Twin of Four Car Parks* (D. Mahni, A. Bounceur, M. Belkadi, A. Oulefki, A. Amira). Cette archive est prévue pour le dépôt public cité par `\coderepo` dans l'article.
+
 
 ## Contenu
 
